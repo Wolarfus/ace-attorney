@@ -1,0 +1,5 @@
+*.bat
+/assets
+/_site
+/.sass-cache
+_config.yml
